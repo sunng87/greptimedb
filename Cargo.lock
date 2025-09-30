@@ -2130,6 +2130,7 @@ dependencies = [
  "common-query",
  "common-recordbatch",
  "common-runtime",
+ "common-stat",
  "common-telemetry",
  "common-test-util",
  "common-time",
@@ -2166,7 +2167,7 @@ dependencies = [
  "session",
  "similar-asserts",
  "snafu 0.8.5",
- "stat",
+ "common-stat",
  "store-api",
  "substrait 0.16.0",
  "table",
@@ -2757,6 +2758,15 @@ dependencies = [
  "serde_json",
  "snafu 0.8.5",
  "sqlparser 0.54.0-greptime",
+]
+
+[[package]]
+name = "common-stat"
+version = "0.16.0"
+dependencies = [
+ "lazy_static",
+ "nix 0.30.1",
+ "prometheus",
 ]
 
 [[package]]
@@ -11492,6 +11502,7 @@ dependencies = [
  "common-runtime",
  "common-session",
  "common-sql",
+ "common-stat",
  "common-telemetry",
  "common-test-util",
  "common-time",
@@ -12275,13 +12286,6 @@ dependencies = [
  "libc",
  "psm",
  "windows-sys 0.52.0",
-]
-
-[[package]]
-name = "stat"
-version = "0.16.0"
-dependencies = [
- "nix 0.30.1",
 ]
 
 [[package]]
