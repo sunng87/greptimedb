@@ -2167,7 +2167,6 @@ dependencies = [
  "session",
  "similar-asserts",
  "snafu 0.8.5",
- "common-stat",
  "store-api",
  "substrait 0.16.0",
  "table",
@@ -2247,6 +2246,7 @@ dependencies = [
  "common-base",
  "common-error",
  "common-macro",
+ "common-stat",
  "common-telemetry",
  "common-test-util",
  "common-wal",
@@ -2254,13 +2254,11 @@ dependencies = [
  "datanode",
  "humantime-serde",
  "meta-client",
- "num_cpus",
  "object-store",
  "serde",
  "serde_json",
  "serde_with",
  "snafu 0.8.5",
- "sysinfo",
  "temp-env",
  "tempfile",
  "toml 0.8.19",
@@ -2764,9 +2762,12 @@ dependencies = [
 name = "common-stat"
 version = "0.16.0"
 dependencies = [
+ "common-base",
  "lazy_static",
  "nix 0.30.1",
+ "num_cpus",
  "prometheus",
+ "sysinfo",
 ]
 
 [[package]]
@@ -4766,6 +4767,7 @@ dependencies = [
  "common-query",
  "common-recordbatch",
  "common-runtime",
+ "common-stat",
  "common-telemetry",
  "common-time",
  "common-version",
@@ -7604,6 +7606,7 @@ dependencies = [
  "common-query",
  "common-recordbatch",
  "common-runtime",
+ "common-stat",
  "common-telemetry",
  "common-test-util",
  "common-time",
